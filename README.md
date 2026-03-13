@@ -1,59 +1,57 @@
-# Portfolio
+# Portfólio SPA em Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.2.
+Este repositório contém um **portfólio pessoal desenvolvido como uma Single Page Application (SPA)** utilizando **Angular**, com foco em **boas práticas de front-end**, **arquitetura de componentes** e **fluxo profissional de versionamento com Git**.
 
-## Development server
+O projeto foi desenvolvido com o objetivo de **demonstrar conhecimentos práticos** em desenvolvimento front-end, alinhados a cenários reais de mercado e ao conteúdo acadêmico de ADS.
 
-To start a local development server, run:
+---
+
+## 🚀 Tecnologias Utilizadas
+
+- **Angular** (SPA, Router, Componentes Standalone)
+- **TypeScript**
+- **HTML5 / CSS3 (SCSS)**
+- **Git & GitHub** (workflow profissional com branches)
+- **Node.js**
+
+---
+
+## 🧠 Conceitos Aplicados
+
+- ✅ Single Page Application (SPA) com **Angular Router**
+- ✅ Componentização e reutilização de código
+- ✅ Comunicação entre componentes com `@Input`
+- ✅ Separação de responsabilidades (páginas vs componentes reutilizáveis)
+- ✅ Estrutura organizada de assets
+- ✅ Fluxo profissional de versionamento com branch de desenvolvimento
+
+---
+
+## 🌿 Organização de Branches
+
+Este repositório segue um fluxo inspirado em ambientes profissionais:
+
+- **`master`**  
+  Branch estável, utilizada como base do projeto e ponto de integração final.
+
+- **`dev`**  
+  Branch de desenvolvimento, onde todas as funcionalidades são implementadas e testadas antes de integração na `master`.
+
+Esse modelo permite isolar desenvolvimento, simular pull requests e manter a branch principal sempre limpa e organizada.
+
+---
+
+## ▶️ Como Executar o Projeto Localmente
 
 ```bash
+# Clone o repositório
+git clone https://github.com/JotaJota404/portfolio.git
+
+# Acesse a pasta do projeto
+cd portfolio
+
+# Instale as dependências
+npm install
+
+# Execute o servidor de desenvolvimento
 ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
