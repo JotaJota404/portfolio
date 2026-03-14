@@ -1,10 +1,14 @@
-<nav>
-  <a routerLinkActive="/home">home</a>
-  <a routerLinkActive="/sobre">sobre</a>
-  <a routerLinkActive="/projetos">projetos</a>
-  <a routerLinkActive="/contato">contato</a> 
-</nav>
-
-<main>
+<header class="navbar">
+  <div class="container nav-inner">
+    <a routerLink="/home" class="brand"> João Gabriel Dev </a>
+    <nav class="nav-links">
+      <a routerLink="/home" routerLinkActive="active">Home</a>
+      <a routerLink="/projetos" routerLinkActive="active">Projetos</a>
+      <a routerLink="/sobre" routerLinkActive="active">Sobre</a>
+      <a routerLink="/contato" routerLinkActive="active">Contato</a>
+    </nav>
+  </div>
+</header> 
+<main class="page">
   <router-outlet></router-outlet>
 </main>

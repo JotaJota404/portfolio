@@ -1,3 +1,9 @@
-@for (p of projetos; track p.titulo) {
-  <app-projeto-card [projeto]="p"></app-projeto-card>
-}
+<section class="projetos">
+  <div class="container">
+  <h1 class="hero-title">Projetos</h1>
+
+  @for (p of projetos; track p.titulo) {
+    <app-projeto-card [projeto]="p"></app-projeto-card>
+  }
+  </div>
+</section>
